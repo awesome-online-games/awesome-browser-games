@@ -36,6 +36,7 @@ A curated list of outstanding browser-based games that require no downloads to p
 ## RPG & Adventure
 
 - [Drakensang Online](https://www.drakensang.com) - Diablo-style hack-and-slash MMORPG.
+- [Bibo.js (Find My Wife)](https://bibo.run/) - Free zero-install outdoor 6DoF WebAR adventure powered by a 17 KB Rust/Wasm visual-inertial odometry engine, sky-monster battles, and QR-shareable neighborhood trails.
 
 ## Contributing
 
