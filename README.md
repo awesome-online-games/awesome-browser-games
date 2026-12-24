@@ -36,8 +36,8 @@ A curated list of outstanding browser-based games that require no downloads to p
 ## RPG & Adventure
 
 - [Drakensang Online](https://www.drakensang.com) - Diablo-style hack-and-slash MMORPG.
-
 - [Soi 6 Nightlife Quest](https://soi6.club) - A low-poly 3D reconstruction of Pattaya's Soi 6 nightlife street with walkable bars, arcade mini-games and a live sea.
+
 ## Contributing
 
 Feel free to submit pull requests or issues to add more awesome browser games. Please ensure they are:
