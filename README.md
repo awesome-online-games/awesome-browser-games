@@ -28,6 +28,7 @@ A curated list of outstanding browser-based games that require no downloads to p
 - [Powerline.io](https://powerline.io) - Snake-like game with neon graphics and multiplayer features.
 - [Cookie Clicker](https://orteil.dashnet.org/cookieclicker) - Popular idle clicking game.
 - [Outlaw Mahjong](https://mahjongcardgame.com) - Mahjong roguelike deckbuilder: play small hands and recruit the 108 outlaws of the Water Margin to beat bosses. · [Details](games/outlaw-mahjong.md)
+- - [3Pick2](https://3pick2.com) - Free, no-login daily dilemma game: pick 2 of 3 tempting options, drop 1 for a hidden twist and roast, and share one link so friends can guess your pick.
 
 ## Classic & Retro
 
