@@ -36,6 +36,7 @@ A curated list of outstanding browser-based games that require no downloads to p
 ## RPG & Adventure
 
 - [Drakensang Online](https://www.drakensang.com) - Diablo-style hack-and-slash MMORPG.
+- [Kathmandu Game](https://kathmandugame.com) - Free 3D browser motorcycle explorer across 8 Kathmandu Valley landmarks with wheelies, dusk lighting, and on-foot plaza walks. · [Details](games/kathmandu-game.md)
 
 ## Contributing
 
